@@ -1,0 +1,10 @@
+# Render blueprint: one free web service built from the Dockerfile.
+services:
+  - type: web
+    name: invoice-desk-sample
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: CLIENT_IP_HEADER # used by the sign-in rate limit
+        value: X-Forwarded-For

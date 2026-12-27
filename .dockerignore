@@ -1,0 +1,9 @@
+.git
+node_modules
+web/node_modules
+web/dist/*
+!web/dist/.gitkeep
+*.db
+*.db-*
+invoice-desk
+docs
